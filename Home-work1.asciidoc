@@ -1,0 +1,37 @@
+1 – Programming Languages are not the same. What are the differences between different Programming Languages?
+
+1-here isn't a hard and fast difference.
+
+Scripting languages are typically languages that are designed to quickly tell some kind of system  / platform what to do. As opposed to write large-scale software. But it's not deep and meaningful distinction.
+
+Typically :
+
+- they're interpretted by some kind of virtual machine, rather than compiled.
+
+BUT C has been called "the scripting language of unix".
+
+And, in practice both Java and Python are compiled to code that runs on a virtual machine. Java just makes this step explicit and Python doesn't. Python is considered a scripting language while Java isn't.
+
+- they're used for small-scale programs that do one thing. 
+
+BUT today people are writing increasingly large applications that run the browser using javascript. And there are some huge Python / Perl / Ruby programs.
+
+- they're "higher level" (ie. have run-time rather than compile-time binding of things like variable names to types)
+
+But really, the difference is not a deep and formal classification. It gets an idea across quickly, but the distinction is fuzzy
+
+
+2-How many compilers for C++ ? What are the differences between them? What are the different C++ standards? What is the difference between IDE and Compiler?
+
+2-IDE - Integrated Development Environment
+
+So what is an IDE? Well in simple terms, an IDE is the software that helps you write your code, provide code completion, code suggestions and those other neat stuff. Yep that's what you call an IDE. So does Code::Blocks and Dev-C++ do those things? They sure do, therefore, they are IDEs and not Compilers. But you may say "Hey but they let me compile my code too?". Do they really or do they use something else?
+
+Compiler
+
+What is this compiler thing that most people ask about? It too is a software or program. But it doesn't do the neat stuff that the IDE does but it is very very important. Without it your IDE won't be able to produce the runnable programs from the source codes you write. What a compiler does is it takes the source code that you write and converts it to machine code or some other low-level language (such as assembly code). If you want a formal definition:
+From wikipedia: The name "compiler" is primarily used for programs that translate source code from a high-level programming language to a lower level language (e.g., assembly language or machine code). The most common reason for wanting to transform source code is to create an executable program.
+
+So how does IDEs like Code::Blocks or Dev-C++ compile your code? They use compilers. Code::Blocks uses MinGW Compiler which is a port of the GCC set of compilers. Dev-C++ uses that same compiler too but the version may vary. Its possible to set up your IDE to use a different compiler such as Intel C++ Compiler too but it varies from IDE to IDE so I won't cover that.
+
+So have a good day and hope you understand what those two terms mean as a figment of the programming world.
